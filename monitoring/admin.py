@@ -1,0 +1,8 @@
+from django.contrib import admin
+from .models import Sensor, Mesure, FilterStatus
+
+# Register your models here.
+
+admin.site.register(Sensor)
+admin.site.register(Mesure)
+admin.site.register(FilterStatus)
